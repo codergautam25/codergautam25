@@ -45,7 +45,7 @@ A production e-commerce platform I designed and run on my own.
 |---|---|---|
 | [JobChecker](https://github.com/codergautam25/JobChecker) | Local-first, privacy-preserving AI job application assistant and dashboard | Python, FastAPI |
 | [ats-resume-builder-scanner](https://github.com/codergautam25/ats-resume-builder-scanner) | Resume parser and ATS keyword-matching tool | TypeScript, React, Node.js |
-| [Kafka-xml-smt](https://github.com/codergautam25/Kafka-xml-smt) | Custom Kafka Connect SMT that transforms legacy XML payloads | Java, Kafka Connect |
+| [Kafka-xml-smt](https://github.com/codergautam25/Kafka-xml-smt) | Kafka Connect sink connector that converts Avro/JSON records to XML | Java, Kafka Connect |
 | [Quarkus_streaming_ksqldb](https://github.com/codergautam25/Quarkus_streaming_ksqldb) | Event processing with Quarkus services and ksqlDB stream joins | Java, Quarkus, ksqlDB |
 | [secure-password-local-manager-vault](https://github.com/codergautam25/secure-password-local-manager-vault) | Local encrypted password vault (AES-256, PBKDF2) | Python |
 | [kafkaProducer](https://github.com/codergautam25/kafkaProducer) / [kafkaConsumer](https://github.com/codergautam25/kafkaConsumer) | Spring Boot Kafka producer and consumer configurations | Java, Spring Boot |
